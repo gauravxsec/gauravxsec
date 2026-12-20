@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hey, I'm Gaurav 👋
 
-<!--
-**gauravxsec/gauravxsec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BSc Cybersecurity Student  
+🔐 Aspiring VAPT Analyst | Cybersecurity Enthusiast
 
-Here are some ideas to get you started:
+I'm a cybersecurity student passionate about understanding how systems, networks, and applications work — and how to secure them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎯 Interests
+- Vulnerability Assessment & Penetration Testing (VAPT)
+- Network & Web Application Security
+- Ethical Hacking
+- Python for Cybersecurity
+
+### 🛠️ Currently Learning
+- Linux & Networking
+- Python
+- SQL & DBMS 
+- Nmap & Wireshark
+- Web Application Security
+
+### 🔬 Hands-on Learning
+- Practicing on TryHackMe
+- Exploring cybersecurity labs
+- Building beginner-friendly security projects
+- Documenting my technical learnings
+
+### 📌 Goals
+- Build practical cybersecurity projects
+- Improve my penetration testing skills
+- Learn through hands-on experience
+- Grow as a cybersecurity professional
+
+---
+
+*Learning, building, breaking things in labs, and understanding how to secure them.*
+
+
